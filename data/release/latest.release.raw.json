@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7604212,
       "digest": "sha256:f05249a89e02ede8ca3a30f2983f1241c0d4d977c12280ebb412d5de629c59ca",
-      "download_count": 50,
+      "download_count": 63,
       "created_at": "2026-11-26T13:21:35Z",
       "updated_at": "2026-11-26T13:21:36Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-aarch64-apple-darwin.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:6259adf0c270cf2a3b66fc0cd3bce32f79986c82b7f5a4ac38d327d7d7b3a137",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-26T13:21:35Z",
       "updated_at": "2026-11-26T13:21:35Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-aarch64-apple-darwin.tar.xz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9447260,
       "digest": "sha256:01bfcf3f95e2c3960d0fb2a29cb75e7869dd226fafb287d08e000682546b6c06",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-11-26T13:21:35Z",
       "updated_at": "2026-11-26T13:21:37Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-aarch64-unknown-linux-gnu.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21601,
       "digest": "sha256:8806c7cce0bf0c987e897851b80214c960dd1db29b0feed1a1e2559e6171b29f",
-      "download_count": 15,
+      "download_count": 20,
       "created_at": "2026-11-26T13:21:35Z",
       "updated_at": "2026-11-26T13:21:35Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-installer.ps1"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 53959,
       "digest": "sha256:fd95c2201dc8f44fe3f0f46e5acccbba29661bf1fc0a82fff0bbcf179448e39e",
-      "download_count": 73,
+      "download_count": 91,
       "created_at": "2026-11-26T13:21:36Z",
       "updated_at": "2026-11-26T13:21:36Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-installer.sh"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13708579,
       "digest": "sha256:77a079ab0de260d93d8d7f043ecbb6d952b6b72a74c071523c6205c9851a53ae",
-      "download_count": 58,
+      "download_count": 68,
       "created_at": "2026-11-26T13:21:37Z",
       "updated_at": "2026-11-26T13:21:38Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:d7525f640b05e7eb8601790fab60a0f44e01e5510dea5bc4169fcc4ea08b68df",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-11-26T13:21:37Z",
       "updated_at": "2026-11-26T13:21:37Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-pc-windows-msvc.zip.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 10808576,
       "digest": "sha256:a55758c94ce815f30bd0264fdec857d36a667f090c9b5e71b32689a9898aea2d",
-      "download_count": 353,
+      "download_count": 415,
       "created_at": "2026-11-26T13:21:37Z",
       "updated_at": "2026-11-26T13:21:39Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-unknown-linux-gnu.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:459adc7ed17a67cc392e39f1c54da3a1f96a8500ad926e36ca2ad880e423a4bf",
-      "download_count": 25,
+      "download_count": 28,
       "created_at": "2026-11-26T13:21:38Z",
       "updated_at": "2026-11-26T13:21:38Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -652,5 +652,17 @@
   "tarball_url": "https://api.github.com/repos/chojs23/concord/tarball/v2.7.3",
   "zipball_url": "https://api.github.com/repos/chojs23/concord/zipball/v2.7.3",
   "body": "## Release Notes\n\n### Bug Fixes\n\n- _(tui)_ Ignore diacritics when searching names (#442) in [#442](https://github.com/chojs23/concord/pull/442) by @Staberman\n- Removed tenor command (#439) in [#439](https://github.com/chojs23/concord/pull/439) by @regarager\n- Changed extension of temporary message file from .txt to .md (#440) in [#440](https://github.com/chojs23/concord/pull/440) by @regarager\n\n### Features\n\n- Optionally use a terminal file manager to select attachments (#441) in [#441](https://github.com/chojs23/concord/pull/441) by @regarager\n\n### New Contributors\n\n- @Staberman made their first contribution in [#442](https://github.com/chojs23/concord/pull/442)\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/chojs23/concord/releases/459443396/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 2
 }

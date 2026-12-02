@@ -1,0 +1,121 @@
+about:
+  description: "A feature-rich TUI client for Discord"
+  license: NOASSERTION
+  homepage: https://github.com/chojs23/concord
+  head: f41a58a
+  archived: false
+  latestVersion: "v2.7.3"
+  latestRelease: "v2.7.3"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T23:17:04Z
+timeline:
+  created: 2026-05-08
+  lastCommit: 2026-11-26
+  lastVersion: 2026-11-26
+  lastRelease: 2026-11-26
+  lastPrerelease: 
+popularity:
+  star: 1705
+  watcher: 5
+  fork: 102
+  release: 95
+  contributor: 46
+  pullRequest: 225
+  issue: 210
+language:
+  Rust: 7705678
+  Nix: 4856
+totalBytes: 7710534
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 4
+    mergedPR: 17
+    openPR: 6
+    closedIssue: 8
+    openIssue: 2
+    commit: 21
+  last60d:
+    since: 2026-10-03
+    release: 7
+    mergedPR: 27
+    openPR: 7
+    closedIssue: 16
+    openIssue: 13
+    commit: 41
+  last90d:
+    since: 2026-09-03
+    release: 16
+    mergedPR: 43
+    openPR: 7
+    closedIssue: 27
+    openIssue: 22
+    commit: 80
+  last180d:
+    since: 2026-06-05
+    release: 65
+    mergedPR: 122
+    openPR: 12
+    closedIssue: 102
+    openIssue: 37
+    commit: 405
+  last360d:
+    since: 2025-12-07
+    release: 95
+    mergedPR: 201
+    openPR: 13
+    closedIssue: 160
+    openIssue: 50
+    commit: 979
+  last720d:
+    since: 2024-12-12
+    release: 95
+    mergedPR: 201
+    openPR: 13
+    closedIssue: 160
+    openIssue: 50
+    commit: 1027
+total:
+  release: 95
+  mergedPR: 202
+  openPR: 13
+  closedIssue: 160
+  openIssue: 50
+  commit: 1027
+---
+path: /home/runner/.x-repo/github.com/chojs23/concord
+collectedAt: 2026-12-02T23:17:10Z
+loc:
+  Rust:
+    code: 201783
+    comments: 1679
+    blanks: 17330
+    files: 401
+  Toml:
+    code: 408
+    comments: 21
+    blanks: 18
+    files: 3
+  Nix:
+    code: 127
+    comments: 20
+    blanks: 20
+    files: 2
+  Json:
+    code: 72
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2369
+    blanks: 1015
+    files: 6
+total:
+  code: 203010
+  comments: 5926
+  blanks: 18607
+  files: 413
+---
+
+---
