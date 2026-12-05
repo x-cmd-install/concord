@@ -14,15 +14,15 @@ x install concord
 
 ## Code insight
 
-Total: **202,390** lines of code across **413** files in the top 5 languages.
+Total: **202,941** lines of code across **413** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 201,783 | 1,679 | 17,330 | 401 |
+| Rust | 202,334 | 1,681 | 17,369 | 401 |
 | Toml | 408 | 21 | 18 | 3 |
 | Nix | 127 | 20 | 20 | 2 |
 | Json | 72 | 0 | 0 | 1 |
-| Markdown | 0 | 2,369 | 1,015 | 6 |
+| Markdown | 0 | 2,372 | 1,016 | 6 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **202,390** lines of code across **413** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.7.3` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-04
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 1,709 · **Forks**: 102 · **Open issues**: 210 · **Contributors**: 46
+- **Stars**: 1,711 · **Forks**: 103 · **Open issues**: 210 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 202 · **Open PRs**: 13 · **Closed issues**: 160 · **Open issues**: 50 · **Commits**: 1027
+- **Releases**: 95 · **Merged PRs**: 206 · **Open PRs**: 9 · **Closed issues**: 160 · **Open issues**: 50 · **Commits**: 1031
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 16 | 6 | 7 | 2 | 21 |
-| last60d | 2026-10-05 | 7 | 27 | 7 | 16 | 13 | 41 |
-| 90d | 2026-09-05 | 15 | 42 | 7 | 27 | 22 | 80 |
-| last180d | 2026-06-07 | 64 | 120 | 12 | 100 | 37 | 405 |
-| 360d | 2025-12-09 | 95 | 201 | 13 | 160 | 50 | 979 |
-| last720d | 2024-12-14 | 95 | 201 | 13 | 160 | 50 | 1027 |
+| 30d | 2026-11-05 | 4 | 16 | 2 | 6 | 2 | 25 |
+| last60d | 2026-10-06 | 7 | 31 | 3 | 16 | 12 | 45 |
+| 90d | 2026-09-06 | 15 | 46 | 3 | 27 | 22 | 84 |
+| last180d | 2026-06-08 | 61 | 124 | 8 | 99 | 37 | 409 |
+| 360d | 2025-12-10 | 95 | 205 | 9 | 160 | 50 | 983 |
+| last720d | 2024-12-15 | 95 | 205 | 9 | 160 | 50 | 1031 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for concord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:59:47Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:54:43Z._
