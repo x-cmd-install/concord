@@ -14,15 +14,15 @@ x install concord
 
 ## Code insight
 
-Total: **202,941** lines of code across **413** files in the top 5 languages.
+Total: **203,476** lines of code across **413** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 202,334 | 1,681 | 17,369 | 401 |
-| Toml | 408 | 21 | 18 | 3 |
+| Rust | 202,872 | 1,701 | 17,423 | 401 |
+| Toml | 405 | 22 | 18 | 3 |
 | Nix | 127 | 20 | 20 | 2 |
 | Json | 72 | 0 | 0 | 1 |
-| Markdown | 0 | 2,382 | 1,023 | 6 |
+| Markdown | 0 | 2,406 | 1,033 | 6 |
 
 ## Source
 
@@ -32,51 +32,51 @@ Total: **202,941** lines of code across **413** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.7.4` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Latest**: `v2.8.0` (2026-12-19)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 1,737 · **Forks**: 108 · **Open issues**: 212 · **Contributors**: 48
+- **Stars**: 1,737 · **Forks**: 109 · **Open issues**: 213 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 206 · **Open PRs**: 12 · **Closed issues**: 160 · **Open issues**: 52 · **Commits**: 1032
+- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 160 · **Open issues**: 53 · **Commits**: 1042
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 11 | 5 | 2 | 4 | 18 |
-| last60d | 2026-10-19 | 6 | 25 | 6 | 12 | 10 | 36 |
-| 90d | 2026-09-19 | 11 | 33 | 6 | 19 | 19 | 54 |
-| last180d | 2026-06-21 | 57 | 112 | 11 | 76 | 36 | 366 |
-| 360d | 2025-12-23 | 96 | 205 | 12 | 160 | 52 | 962 |
-| last720d | 2024-12-28 | 96 | 205 | 12 | 160 | 52 | 1032 |
+| 30d | 2026-11-20 | 4 | 14 | 4 | 1 | 5 | 15 |
+| last60d | 2026-10-21 | 7 | 29 | 5 | 11 | 10 | 45 |
+| 90d | 2026-09-21 | 11 | 37 | 5 | 19 | 20 | 61 |
+| last180d | 2026-06-23 | 56 | 115 | 10 | 71 | 37 | 350 |
+| 360d | 2025-12-25 | 97 | 209 | 11 | 160 | 53 | 961 |
+| last720d | 2024-12-30 | 97 | 209 | 11 | 160 | 53 | 1042 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [concord-aarch64-apple-darwin.tar.xz](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-apple-darwin.tar.xz) | 7.2 MiB | `native/darwin/arm64` |
-| [concord-aarch64-apple-darwin.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
-| [concord-aarch64-unknown-linux-gnu.tar.xz](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-unknown-linux-gnu.tar.xz) | 9.0 MiB | `native/linux/arm64/glibc` |
-| [concord-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
-| [concord-installer.ps1](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-installer.ps1) | 21.1 KiB | `other` |
-| [concord-installer.sh](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-installer.sh) | 52.7 KiB | `other` |
-| [concord-npm-package.tar.gz](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-npm-package.tar.gz) | 51.9 KiB | `native/unknown` |
-| [concord-x86_64-apple-darwin.tar.xz](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-apple-darwin.tar.xz) | 8.5 MiB | `native/darwin/x64` |
-| [concord-x86_64-apple-darwin.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
-| [concord-x86_64-pc-windows-msvc.zip](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-pc-windows-msvc.zip) | 13.1 MiB | `native/win/x64` |
-| [concord-x86_64-pc-windows-msvc.zip.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
-| [concord-x86_64-unknown-linux-gnu.tar.xz](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-unknown-linux-gnu.tar.xz) | 10.3 MiB | `native/linux/x64/glibc` |
-| [concord-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
-| [concord.rb](https://github.com/chojs23/concord/releases/download/v2.7.4/concord.rb) | 2.4 KiB | `other` |
-| [dist-manifest.json](https://github.com/chojs23/concord/releases/download/v2.7.4/dist-manifest.json) | 32.5 KiB | `other` |
-| [sha256.sum](https://github.com/chojs23/concord/releases/download/v2.7.4/sha256.sum) | 691 B | `other` |
-| [source.tar.gz](https://github.com/chojs23/concord/releases/download/v2.7.4/source.tar.gz) | 3.8 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/chojs23/concord/releases/download/v2.7.4/source.tar.gz.sha256) | 81 B | `other` |
+| [concord-aarch64-apple-darwin.tar.xz](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-apple-darwin.tar.xz) | 7.5 MiB | `native/darwin/arm64` |
+| [concord-aarch64-apple-darwin.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
+| [concord-aarch64-unknown-linux-gnu.tar.xz](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-unknown-linux-gnu.tar.xz) | 9.5 MiB | `native/linux/arm64/glibc` |
+| [concord-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
+| [concord-installer.ps1](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-installer.ps1) | 21.1 KiB | `other` |
+| [concord-installer.sh](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-installer.sh) | 52.7 KiB | `other` |
+| [concord-npm-package.tar.gz](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-npm-package.tar.gz) | 52.8 KiB | `native/unknown` |
+| [concord-x86_64-apple-darwin.tar.xz](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-apple-darwin.tar.xz) | 8.7 MiB | `native/darwin/x64` |
+| [concord-x86_64-apple-darwin.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
+| [concord-x86_64-pc-windows-msvc.zip](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-pc-windows-msvc.zip) | 13.5 MiB | `native/win/x64` |
+| [concord-x86_64-pc-windows-msvc.zip.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
+| [concord-x86_64-unknown-linux-gnu.tar.xz](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-unknown-linux-gnu.tar.xz) | 10.8 MiB | `native/linux/x64/glibc` |
+| [concord-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
+| [concord.rb](https://github.com/chojs23/concord/releases/download/v2.8.0/concord.rb) | 2.4 KiB | `other` |
+| [dist-manifest.json](https://github.com/chojs23/concord/releases/download/v2.8.0/dist-manifest.json) | 32.8 KiB | `other` |
+| [sha256.sum](https://github.com/chojs23/concord/releases/download/v2.8.0/sha256.sum) | 691 B | `other` |
+| [source.tar.gz](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz) | 3.8 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for concord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:47:40Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:30:47Z._
