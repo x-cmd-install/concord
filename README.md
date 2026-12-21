@@ -22,7 +22,7 @@ Total: **203,476** lines of code across **413** files in the top 5 languages.
 | Toml | 405 | 22 | 18 | 3 |
 | Nix | 127 | 20 | 20 | 2 |
 | Json | 72 | 0 | 0 | 1 |
-| Markdown | 0 | 2,406 | 1,033 | 6 |
+| Markdown | 0 | 2,407 | 1,034 | 6 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **203,476** lines of code across **413** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.8.0` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 1,737 · **Forks**: 109 · **Open issues**: 213 · **Contributors**: 49
+- **Stars**: 1,738 · **Forks**: 109 · **Open issues**: 213 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 160 · **Open issues**: 53 · **Commits**: 1042
+- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 160 · **Open issues**: 53 · **Commits**: 1043
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 14 | 4 | 1 | 5 | 15 |
-| last60d | 2026-10-21 | 7 | 29 | 5 | 11 | 10 | 45 |
-| 90d | 2026-09-21 | 11 | 37 | 5 | 19 | 20 | 61 |
-| last180d | 2026-06-23 | 56 | 115 | 10 | 71 | 37 | 350 |
-| 360d | 2025-12-25 | 97 | 209 | 11 | 160 | 53 | 961 |
-| last720d | 2024-12-30 | 97 | 209 | 11 | 160 | 53 | 1042 |
+| 30d | 2026-11-21 | 4 | 12 | 4 | 1 | 5 | 16 |
+| last60d | 2026-10-22 | 7 | 29 | 5 | 11 | 9 | 46 |
+| 90d | 2026-09-22 | 11 | 37 | 5 | 19 | 20 | 62 |
+| last180d | 2026-06-24 | 56 | 112 | 10 | 70 | 37 | 351 |
+| 360d | 2025-12-26 | 97 | 209 | 11 | 160 | 53 | 962 |
+| last720d | 2024-12-31 | 97 | 209 | 11 | 160 | 53 | 1043 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for concord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:30:47Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:52Z._
