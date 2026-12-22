@@ -38,22 +38,22 @@ Total: **203,476** lines of code across **413** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,738 · **Forks**: 109 · **Open issues**: 213 · **Contributors**: 49
+- **Stars**: 1,744 · **Forks**: 108 · **Open issues**: 213 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 160 · **Open issues**: 53 · **Commits**: 1043
+- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 161 · **Open issues**: 52 · **Commits**: 1043
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 12 | 4 | 1 | 5 | 16 |
-| last60d | 2026-10-22 | 7 | 29 | 5 | 11 | 9 | 46 |
-| 90d | 2026-09-22 | 11 | 37 | 5 | 19 | 20 | 62 |
-| last180d | 2026-06-24 | 56 | 112 | 10 | 70 | 37 | 351 |
-| 360d | 2025-12-26 | 97 | 209 | 11 | 160 | 53 | 962 |
-| last720d | 2024-12-31 | 97 | 209 | 11 | 160 | 53 | 1043 |
+| 30d | 2026-11-22 | 3 | 12 | 4 | 2 | 4 | 16 |
+| last60d | 2026-10-23 | 7 | 29 | 5 | 12 | 8 | 46 |
+| 90d | 2026-09-23 | 10 | 37 | 5 | 19 | 18 | 62 |
+| last180d | 2026-06-25 | 55 | 112 | 10 | 70 | 35 | 351 |
+| 360d | 2025-12-27 | 97 | 209 | 11 | 161 | 52 | 962 |
+| last720d | 2025-01-01 | 97 | 209 | 11 | 161 | 52 | 1043 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for concord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:52Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:44Z._
