@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7819220,
       "digest": "sha256:929b0869a0bca104ad29125a24536c31040bb8fda81667bb62e19b0aef303684",
-      "download_count": 41,
+      "download_count": 47,
       "created_at": "2026-12-19T14:41:41Z",
       "updated_at": "2026-12-19T14:41:42Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-apple-darwin.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:91607eae358c9263e7c537dd4e7c4e20def83a02810c84973667d0d33ca47281",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-19T14:41:41Z",
       "updated_at": "2026-12-19T14:41:41Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-apple-darwin.tar.xz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9934476,
       "digest": "sha256:d80860459e8232ad2943a01fba5890dececbdddc483e1ee8a152e1a7434a0118",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-12-19T14:41:41Z",
       "updated_at": "2026-12-19T14:41:43Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-unknown-linux-gnu.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:09fd6d2ee8f91f465c2de712971a90131c90696b0c0641cf4637a9b93df0a3f9",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-19T14:41:41Z",
       "updated_at": "2026-12-19T14:41:41Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21601,
       "digest": "sha256:52c7fef70936d5417d99f7138317957201bacd2d44f15eb15b1c23b385cb1cdc",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-19T14:41:41Z",
       "updated_at": "2026-12-19T14:41:42Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-installer.ps1"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 53959,
       "digest": "sha256:d535277ae98912d29b32251db7fc5493ff14cad95b6d75e89847b4482e0131b9",
-      "download_count": 50,
+      "download_count": 58,
       "created_at": "2026-12-19T14:41:42Z",
       "updated_at": "2026-12-19T14:41:42Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-installer.sh"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9133396,
       "digest": "sha256:52fb453195fd0381413b945b479e94c3c7c90a0f7c9be037e003973b9e565e1e",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-19T14:41:42Z",
       "updated_at": "2026-12-19T14:41:44Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-apple-darwin.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:e1f496e14e0444e40f53841e8dacaa1e9e2a89113b661f2c1e3b87ed85147eb3",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-19T14:41:42Z",
       "updated_at": "2026-12-19T14:41:43Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-apple-darwin.tar.xz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 14104583,
       "digest": "sha256:e7199b8a8ca88c5be76b2c61427f0502280a6026583c3d5cda0b16ecfae49adf",
-      "download_count": 99,
+      "download_count": 137,
       "created_at": "2026-12-19T14:41:42Z",
       "updated_at": "2026-12-19T14:41:43Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:f1a4d0bae7bf3e79f57a440ee18160bacd2ae74f62b8a61b303587fe9fbd156b",
-      "download_count": 28,
+      "download_count": 35,
       "created_at": "2026-12-19T14:41:42Z",
       "updated_at": "2026-12-19T14:41:43Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-pc-windows-msvc.zip.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 11294856,
       "digest": "sha256:afefab76f1661dd2948cc77b4157d818d38fb542fa8d02aca1d4a79904bb39bd",
-      "download_count": 265,
+      "download_count": 318,
       "created_at": "2026-12-19T14:41:43Z",
       "updated_at": "2026-12-19T14:41:44Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-unknown-linux-gnu.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:3b37ef05709d522be07ae79fefaa7db8c1fc280bdf48f13c0c122dc595432ab6",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-19T14:41:43Z",
       "updated_at": "2026-12-19T14:41:44Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/concord-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 691,
       "digest": "sha256:41a3468cee50bb6b6dcf36e13f7aace69b98aafbc27f22630931464ad74bc919",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-19T14:41:44Z",
       "updated_at": "2026-12-19T14:41:44Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/sha256.sum"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 4003512,
       "digest": "sha256:093e1e7323a24acc16262da5d05cc1c2d7886e1a87e2a5e9a2b2e67ae8bd845e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-19T14:41:44Z",
       "updated_at": "2026-12-19T14:41:45Z",
       "browser_download_url": "https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz"

@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: concord
+  visiblename: concord
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Discord API wrapper library made in C
+  maintainers:
+    - sigmanificient@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: concord
+  visiblename: concord
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Discord API wrapper library made in C
+  maintainers:
+    - emneo@kreog.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: concord
   binname: concord
@@ -14,8 +36,8 @@
   srcname: concord-bin
   binname: concord-bin
   visiblename: concord-bin
-  version: 2.7.2
-  origversion: 2.7.2-1
+  version: 2.8.0
+  origversion: 2.8.0-1
   status: newest
   summary: A feature-rich TUI client for Discord
   maintainers:
@@ -49,32 +71,10 @@
 - repo: homebrew
   srcname: concord
   visiblename: concord
-  version: 2.7.2
+  version: 2.8.0
   origversion: null
   status: newest
   summary: Terminal user interface client for Discord
-- repo: nix_stable_24_11
-  srcname: concord
-  visiblename: concord
-  version: 2.3.0
-  origversion: null
-  status: outdated
-  summary: Discord API wrapper library made in C
-  maintainers:
-    - emneo@kreog.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: concord
-  visiblename: concord
-  version: 2.3.0
-  origversion: null
-  status: outdated
-  summary: Discord API wrapper library made in C
-  maintainers:
-    - sigmanificient@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: concord
   visiblename: concord
@@ -87,6 +87,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: concord
+  visiblename: concord
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Discord API wrapper library made in C
+  maintainers:
+    - sigmanificient@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: concord
   visiblename: concord
   version: 2.3.0
