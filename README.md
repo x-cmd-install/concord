@@ -38,22 +38,22 @@ Total: **203,476** lines of code across **413** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,744 · **Forks**: 108 · **Open issues**: 213 · **Contributors**: 49
+- **Stars**: 1,743 · **Forks**: 109 · **Open issues**: 213 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 11 · **Closed issues**: 161 · **Open issues**: 52 · **Commits**: 1043
+- **Releases**: 97 · **Merged PRs**: 210 · **Open PRs**: 12 · **Closed issues**: 161 · **Open issues**: 52 · **Commits**: 1043
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 12 | 4 | 2 | 4 | 16 |
-| last60d | 2026-10-23 | 7 | 29 | 5 | 12 | 8 | 46 |
-| 90d | 2026-09-23 | 10 | 37 | 5 | 19 | 18 | 62 |
-| last180d | 2026-06-25 | 55 | 112 | 10 | 70 | 35 | 351 |
-| 360d | 2025-12-27 | 97 | 209 | 11 | 161 | 52 | 962 |
-| last720d | 2025-01-01 | 97 | 209 | 11 | 161 | 52 | 1043 |
+| 30d | 2026-11-23 | 3 | 10 | 5 | 1 | 4 | 16 |
+| last60d | 2026-10-24 | 7 | 27 | 6 | 11 | 8 | 46 |
+| 90d | 2026-09-24 | 10 | 37 | 6 | 19 | 18 | 62 |
+| last180d | 2026-06-26 | 55 | 110 | 11 | 69 | 35 | 351 |
+| 360d | 2025-12-28 | 97 | 209 | 12 | 161 | 52 | 962 |
+| last720d | 2025-01-02 | 97 | 209 | 12 | 161 | 52 | 1043 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Total: **203,476** lines of code across **413** files in the top 5 languages.
 | [source.tar.gz](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz) | 3.8 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/concord). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.3.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for concord lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `concord` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for concord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:44Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:45:19Z._

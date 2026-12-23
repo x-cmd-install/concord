@@ -38,22 +38,22 @@ x install concord
 
 ## 流行度
 
-- **Star**: 1,744 · **Fork**: 108 · **开放 issue**: 213 · **贡献者**: 49
+- **Star**: 1,743 · **Fork**: 109 · **开放 issue**: 213 · **贡献者**: 49
 
 ## 累计统计
 
-- **发布数**: 97 · **已合并 PR**: 210 · **开放 PR**: 11 · **已关闭 issue**: 161 · **开放 issue**: 52 · **提交数**: 1043
+- **发布数**: 97 · **已合并 PR**: 210 · **开放 PR**: 12 · **已关闭 issue**: 161 · **开放 issue**: 52 · **提交数**: 1043
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 12 | 4 | 2 | 4 | 16 |
-| last60d | 2026-10-23 | 7 | 29 | 5 | 12 | 8 | 46 |
-| 90d | 2026-09-23 | 10 | 37 | 5 | 19 | 18 | 62 |
-| last180d | 2026-06-25 | 55 | 112 | 10 | 70 | 35 | 351 |
-| 360d | 2025-12-27 | 97 | 209 | 11 | 161 | 52 | 962 |
-| last720d | 2025-01-01 | 97 | 209 | 11 | 161 | 52 | 1043 |
+| 30d | 2026-11-23 | 3 | 10 | 5 | 1 | 4 | 16 |
+| last60d | 2026-10-24 | 7 | 27 | 6 | 11 | 8 | 46 |
+| 90d | 2026-09-24 | 10 | 37 | 6 | 19 | 18 | 62 |
+| last180d | 2026-06-26 | 55 | 110 | 11 | 69 | 35 | 351 |
+| 360d | 2025-12-28 | 97 | 209 | 12 | 161 | 52 | 962 |
+| last720d | 2025-01-02 | 97 | 209 | 12 | 161 | 52 | 1043 |
 
 ## Release 资产
 
@@ -78,6 +78,15 @@ x install concord
 | [source.tar.gz](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz) | 3.8 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/chojs23/concord/releases/download/v2.8.0/source.tar.gz.sha256) | 81 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/concord) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.3.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 concord 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `concord` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +96,4 @@ concord 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:22:44Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:45:19Z._
